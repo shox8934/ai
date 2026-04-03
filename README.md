@@ -1,0 +1,2 @@
+# ai
+salohuddinov kick pls
